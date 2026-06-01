@@ -1,0 +1,70 @@
+body {
+  background-color: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+
+  background-color: white;
+  border-radius: 15px;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+.dday {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: crimson;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 15px;
+
+  border: none;
+  border-radius: 8px;
+
+  background-color: royalblue;
+  color: white;
+
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 10px;
+  margin-bottom: 10px;
+
+  background-color: #eef1ff;
+  border-radius: 8px;
+}
+
+ul {
+  padding: 0;
+}
